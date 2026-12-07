@@ -1,0 +1,8 @@
+StarDict's dict ifo file
+version=2.4.2
+wordcount=30
+idxfilesize=456
+bookname=书蠹示例词典
+sametypesequence=m
+description=BookNest 内置示例词典，词条由本项目自编，以 CC0 1.0 公有领域贡献。仅用于演示离线查词。
+author=BookNest

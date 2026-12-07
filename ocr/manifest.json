@@ -1,0 +1,49 @@
+{
+  "engine": "7.0.0",
+  "core": "7.0.0",
+  "dataPackages": [
+    "chi_sim@1.0.0",
+    "eng@1.0.0"
+  ],
+  "langs": [
+    {
+      "name": "chi_sim",
+      "file": "chi_sim.traineddata.gz",
+      "bytes": 1718768,
+      "variant": "4.0.0_best_int"
+    },
+    {
+      "name": "eng",
+      "file": "eng.traineddata.gz",
+      "bytes": 2952873,
+      "variant": "4.0.0_best_int"
+    }
+  ],
+  "cores": [
+    "tesseract-core-simd-lstm.wasm.js"
+  ],
+  "files": [
+    {
+      "path": "tesseract.esm.min.js",
+      "bytes": 63220
+    },
+    {
+      "path": "worker.min.js",
+      "bytes": 111307
+    },
+    {
+      "path": "tesseract-core-simd-lstm.wasm.js",
+      "bytes": 3899472
+    },
+    {
+      "path": "tessdata/chi_sim.traineddata.gz",
+      "bytes": 1718768
+    },
+    {
+      "path": "tessdata/eng.traineddata.gz",
+      "bytes": 2952873
+    }
+  ],
+  "total": 8745640,
+  "generatedAt": "2026-12-07"
+}
